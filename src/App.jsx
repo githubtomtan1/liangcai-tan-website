@@ -405,12 +405,6 @@ export default function LiangcaiTanAIResearchWebsite() {
                     </span>
                   ))}
                 </div>
-                <div className="mt-10 rounded-3xl border border-white/10 bg-white/5 p-6">
-                  <p className="text-lg font-semibold">Next updates</p>
-                  <p className="mt-3 leading-7 text-white/70">
-                    Add links to your downloadable resume, LinkedIn, Google Scholar, patent list, GitHub, and selected project pages before publishing.
-                  </p>
-                </div>
               </div>
             </CardContent>
           </Card>
